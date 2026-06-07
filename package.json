@@ -1,0 +1,567 @@
+{
+  "name": "createexample",
+  "displayName": "CreateExample",
+  "description": "Insert code example templates into the current file",
+  "version": "0.1.0",
+  "publisher": "X-starRelight",
+  "private": true,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/X-starRelight/createexample"
+  },
+  "engines": {
+    "vscode": "^1.96.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "author": {"name": "X-starRelight"},
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "createExample.py.helloWorld",
+        "title": "Py: HelloWorld",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.py.argparse",
+        "title": "Py: Argparse",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.py.cli",
+        "title": "Py: Cli",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.py.flaskApp",
+        "title": "Py: FlaskApp",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.py.fastapi",
+        "title": "Py: FastAPI",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.py.asyncio",
+        "title": "Py: AsyncIO",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.py.classBasic",
+        "title": "Py: ClassBasic",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.py.dataclass",
+        "title": "Py: Dataclass",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.py.enum",
+        "title": "Py: Enum",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.py.unittest",
+        "title": "Py: Unittest",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.py.pytest",
+        "title": "Py: Pytest",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.py.logging",
+        "title": "Py: Logging",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.py.clickCli",
+        "title": "Py: ClickCli",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.py.typerCli",
+        "title": "Py: TyperCli",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.py.pydantic",
+        "title": "Py: Pydantic",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.js.helloWorld",
+        "title": "JS: HelloWorld",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.js.httpServer",
+        "title": "JS: HttpServer",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.js.expressApp",
+        "title": "JS: ExpressApp",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.js.asyncAwait",
+        "title": "JS: AsyncAwait",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.js.fileReadWrite",
+        "title": "JS: FileReadWrite",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.js.cliArgs",
+        "title": "JS: CliArgs",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.js.readline",
+        "title": "JS: Readline",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.js.eventEmitter",
+        "title": "JS: EventEmitter",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.js.timer",
+        "title": "JS: Timer",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.js.jsonProcess",
+        "title": "JS: JsonProcess",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.bun.fileIO",
+        "title": "Bun: FileIO",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.bun.sqlite",
+        "title": "Bun: SQLite",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.deno.fileIO",
+        "title": "Deno: FileIO",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.deno.kv",
+        "title": "Deno: KV",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.web.domQuery",
+        "title": "Web: DomQuery",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.web.fetchAPI",
+        "title": "Web: FetchAPI",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.web.localStorage",
+        "title": "Web: LocalStorage",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.web.counter",
+        "title": "Web: Counter",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.web.formHandler",
+        "title": "Web: FormHandler",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.ts.helloWorld",
+        "title": "TS: HelloWorld",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.ts.interface",
+        "title": "TS: Interface",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.ts.generic",
+        "title": "TS: Generic",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.ts.enumExample",
+        "title": "TS: Enum",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.ts.typeUtility",
+        "title": "TS: TypeUtility",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.ts.typeGuard",
+        "title": "TS: TypeGuard",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.ts.decorator",
+        "title": "TS: Decorator",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.ts.reactComponent",
+        "title": "TS: ReactComponent",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.c.helloWorld",
+        "title": "C: HelloWorld",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.cpp.helloWorld",
+        "title": "C++: HelloWorld",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.csharp.helloWorld",
+        "title": "C#: HelloWorld",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.go.helloWorld",
+        "title": "Go: HelloWorld",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.rust.helloWorld",
+        "title": "Rust: HelloWorld",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.java.helloWorld",
+        "title": "Java: HelloWorld",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.ruby.helloWorld",
+        "title": "Ruby: HelloWorld",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.kotlin.helloWorld",
+        "title": "Kotlin: HelloWorld",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.swift.helloWorld",
+        "title": "Swift: HelloWorld",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.r.helloWorld",
+        "title": "R: HelloWorld",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.shell.helloWorld",
+        "title": "Shell: HelloWorld",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.lua.helloWorld",
+        "title": "Lua: HelloWorld",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.zig.helloWorld",
+        "title": "Zig: HelloWorld",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.dockerfile.node",
+        "title": "Dockerfile: Node",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.dockerfile.python",
+        "title": "Dockerfile: Python",
+        "category": "Example"
+      },
+      {
+        "command": "createExample.dockerfile.multiStage",
+        "title": "Dockerfile: MultiStage",
+        "category": "Example"
+      }
+    ],
+    "menus": {
+      "commandPalette": [
+        {
+          "command": "createExample.py.helloWorld",
+          "when": "resourceLangId == python"
+        },
+        {
+          "command": "createExample.py.argparse",
+          "when": "resourceLangId == python"
+        },
+        {
+          "command": "createExample.py.cli",
+          "when": "resourceLangId == python"
+        },
+        {
+          "command": "createExample.py.flaskApp",
+          "when": "resourceLangId == python"
+        },
+        {
+          "command": "createExample.py.fastapi",
+          "when": "resourceLangId == python"
+        },
+        {
+          "command": "createExample.py.asyncio",
+          "when": "resourceLangId == python"
+        },
+        {
+          "command": "createExample.py.classBasic",
+          "when": "resourceLangId == python"
+        },
+        {
+          "command": "createExample.py.dataclass",
+          "when": "resourceLangId == python"
+        },
+        {
+          "command": "createExample.py.enum",
+          "when": "resourceLangId == python"
+        },
+        {
+          "command": "createExample.py.unittest",
+          "when": "resourceLangId == python"
+        },
+        {
+          "command": "createExample.py.pytest",
+          "when": "resourceLangId == python"
+        },
+        {
+          "command": "createExample.py.logging",
+          "when": "resourceLangId == python"
+        },
+        {
+          "command": "createExample.py.clickCli",
+          "when": "resourceLangId == python"
+        },
+        {
+          "command": "createExample.py.typerCli",
+          "when": "resourceLangId == python"
+        },
+        {
+          "command": "createExample.py.pydantic",
+          "when": "resourceLangId == python"
+        },
+        {
+          "command": "createExample.js.helloWorld",
+          "when": "resourceLangId == javascript"
+        },
+        {
+          "command": "createExample.js.httpServer",
+          "when": "resourceLangId == javascript"
+        },
+        {
+          "command": "createExample.js.expressApp",
+          "when": "resourceLangId == javascript"
+        },
+        {
+          "command": "createExample.js.asyncAwait",
+          "when": "resourceLangId == javascript"
+        },
+        {
+          "command": "createExample.js.fileReadWrite",
+          "when": "resourceLangId == javascript"
+        },
+        {
+          "command": "createExample.js.cliArgs",
+          "when": "resourceLangId == javascript"
+        },
+        {
+          "command": "createExample.js.readline",
+          "when": "resourceLangId == javascript"
+        },
+        {
+          "command": "createExample.js.eventEmitter",
+          "when": "resourceLangId == javascript"
+        },
+        {
+          "command": "createExample.js.timer",
+          "when": "resourceLangId == javascript"
+        },
+        {
+          "command": "createExample.js.jsonProcess",
+          "when": "resourceLangId == javascript"
+        },
+        {
+          "command": "createExample.bun.fileIO",
+          "when": "resourceLangId == javascript"
+        },
+        {
+          "command": "createExample.bun.sqlite",
+          "when": "resourceLangId == javascript"
+        },
+        {
+          "command": "createExample.deno.fileIO",
+          "when": "resourceLangId == javascript || resourceLangId == typescript"
+        },
+        {
+          "command": "createExample.deno.kv",
+          "when": "resourceLangId == javascript || resourceLangId == typescript"
+        },
+        {
+          "command": "createExample.web.domQuery",
+          "when": "resourceLangId == javascript"
+        },
+        {
+          "command": "createExample.web.fetchAPI",
+          "when": "resourceLangId == javascript"
+        },
+        {
+          "command": "createExample.web.localStorage",
+          "when": "resourceLangId == javascript"
+        },
+        {
+          "command": "createExample.web.counter",
+          "when": "resourceLangId == javascript"
+        },
+        {
+          "command": "createExample.web.formHandler",
+          "when": "resourceLangId == javascript"
+        },
+        {
+          "command": "createExample.ts.helloWorld",
+          "when": "resourceLangId == typescript"
+        },
+        {
+          "command": "createExample.ts.interface",
+          "when": "resourceLangId == typescript"
+        },
+        {
+          "command": "createExample.ts.generic",
+          "when": "resourceLangId == typescript"
+        },
+        {
+          "command": "createExample.ts.enumExample",
+          "when": "resourceLangId == typescript"
+        },
+        {
+          "command": "createExample.ts.typeUtility",
+          "when": "resourceLangId == typescript"
+        },
+        {
+          "command": "createExample.ts.typeGuard",
+          "when": "resourceLangId == typescript"
+        },
+        {
+          "command": "createExample.ts.decorator",
+          "when": "resourceLangId == typescript"
+        },
+        {
+          "command": "createExample.ts.reactComponent",
+          "when": "resourceLangId == typescriptreact"
+        },
+        {
+          "command": "createExample.c.helloWorld",
+          "when": "resourceLangId == c"
+        },
+        {
+          "command": "createExample.cpp.helloWorld",
+          "when": "resourceLangId == cpp"
+        },
+        {
+          "command": "createExample.csharp.helloWorld",
+          "when": "resourceLangId == csharp"
+        },
+        {
+          "command": "createExample.go.helloWorld",
+          "when": "resourceLangId == go"
+        },
+        {
+          "command": "createExample.rust.helloWorld",
+          "when": "resourceLangId == rust"
+        },
+        {
+          "command": "createExample.java.helloWorld",
+          "when": "resourceLangId == java"
+        },
+        {
+          "command": "createExample.ruby.helloWorld",
+          "when": "resourceLangId == ruby"
+        },
+        {
+          "command": "createExample.kotlin.helloWorld",
+          "when": "resourceLangId == kotlin"
+        },
+        {
+          "command": "createExample.swift.helloWorld",
+          "when": "resourceLangId == swift"
+        },
+        {
+          "command": "createExample.r.helloWorld",
+          "when": "resourceLangId == r"
+        },
+        {
+          "command": "createExample.shell.helloWorld",
+          "when": "resourceLangId == shellscript"
+        },
+        {
+          "command": "createExample.lua.helloWorld",
+          "when": "resourceLangId == lua"
+        },
+        {
+          "command": "createExample.zig.helloWorld",
+          "when": "resourceLangId == zig"
+        },
+        {
+          "command": "createExample.dockerfile.node",
+          "when": "resourceLangId == dockerfile"
+        },
+        {
+          "command": "createExample.dockerfile.python",
+          "when": "resourceLangId == dockerfile"
+        },
+        {
+          "command": "createExample.dockerfile.multiStage",
+          "when": "resourceLangId == dockerfile"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "lint": "eslint src --ext ts"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@stylistic/eslint-plugin": "^5.10.0",
+    "@types/node": "^25.9.2",
+    "@types/vscode": "^1.96.0",
+    "eslint": "^10.4.1",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.39.0"
+  }
+}
